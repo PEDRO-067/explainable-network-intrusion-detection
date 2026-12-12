@@ -1,0 +1,19 @@
+# Virtual environments
+/xai_ids_research/
+/.venv/
+
+# UNSW-NB15 data
+/data/UNSW_NB15/raw/
+/data/UNSW_NB15/processed/
+
+# Generated experiment outputs
+/artifacts/
+/notebooks/attack_category_distribution.png
+/notebooks/confusion_matrix.png
+/notebooks/local_analysis.png
+/notebooks/matriz_confusao.png
+
+# Python and Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
