@@ -1,6 +1,6 @@
 # Explainable Network Intrusion Detection with UNSW-NB15
 
-This study compares two scikit-learn histogram gradient boosting classifiers (HGBC) for binary intrusion detection on UNSW-NB15. The first uses all 57 features. The second uses 15 features selected by combining explainable AI (XAI) methods. We use SHAP to examine which features drive the reduced model's predictions.
+This study was developed as part of an undergraduate research project. It compares two scikit-learn histogram gradient boosting classifiers (HGBC) for binary intrusion detection on UNSW-NB15. The first uses all 57 features. The second uses 15 features selected by combining explainable AI (XAI) methods. We use SHAP to examine which features drive the reduced model's predictions.
 
 ## Dataset
 
